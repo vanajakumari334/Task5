@@ -1,0 +1,128 @@
+[
+  {
+    "id": "b1",
+    "title": "The Art of Programming",
+    "author": "Donald Knuth",
+    "price": 39.99,
+    "image": "https://m.media-amazon.com/images/I/61fiSM2bf6L._UF1000,1000_QL80_.jpg"
+  },
+  {
+    "id": "b2",
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "price": 21.99,
+    "image": "https://m.media-amazon.com/images/I/81JJ7fyyKyS._AC_UF1000,1000_QL80_DpWeblab_.jpg"
+  },
+  {
+    "id": "b3",
+    "title": "You Don’t Know JS",
+    "author": "Kyle Simpson",
+    "price": 24.99,
+    "image": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1580357376i/50718908.jpg"
+  },
+  {
+    "id": "b4",
+    "title": "Eloquent JavaScript",
+    "author": "Marijn Haverbeke",
+    "price": 19.99,
+    "image": "https://eloquentjavascript.net/img/cover.jpg"
+  },
+  {
+    "id": "b5",
+    "title": "Effective Java",
+    "author": "Joshua Bloch",
+    "price": 34.50,
+    "image": "https://rukminim2.flixcart.com/image/850/1000/ki6bgcw0-0/book/0/8/z/effective-java-original-imafyyg6mhphannk.jpeg?q=20&crop=false"
+  },
+   {
+    "id": "b6",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "price": 18.00,
+    "image": "https://m.media-amazon.com/images/I/81F90H7hnML._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    "id": "b7",
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt",
+    "price": 32.75,
+    "image": "https://m.media-amazon.com/images/I/71VStSjZmpL._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    "id": "b8",
+    "title": "Python Crash Course",
+    "author": "Eric Matthes",
+    "price": 26.49,
+    "image": "https://m.media-amazon.com/images/I/71pys4B4OVL._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    "id": "b9",
+    "title": "Introduction to Algorithms",
+    "author": "Thomas H. Cormen",
+    "price": 44.95,
+    "image": "https://m.media-amazon.com/images/I/61ZYxrQEpCL._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    "id": "b10",
+    "title": "The Lean Startup",
+    "author": "Eric Ries",
+    "price": 22.99,
+    "image": "https://m.media-amazon.com/images/I/71sxTeZIi6L.jpg"
+  },
+  {
+    "id": "b11",
+    "title": "Design Patterns",
+    "author": "Erich Gamma",
+    "price": 37.25,
+    "image": "https://rukminim2.flixcart.com/image/850/1000/book/4/0/2/design-patterns-elements-of-reusable-object-oriented-software-original-imaerfy3qddhaep2.jpeg?q=90&crop=false"
+  },
+  {
+    "id": "b12",
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "price": 15.00,
+    "image": "https://m.media-amazon.com/images/I/81ioPZFMeUL._UF1000,1000_QL80_.jpg"
+  },
+  {
+    "id": "b13",
+    "title": "Rich Dad Poor Dad",
+    "author": "Robert Kiyosaki",
+    "price": 17.99,
+    "image": "https://m.media-amazon.com/images/I/81BE7eeKzAL.jpg"
+  },
+  {
+    "id": "b14",
+    "title": "The Subtle Art of Not Giving a F*ck",
+    "author": "Mark Manson",
+    "price": 19.50,
+    "image": "https://m.media-amazon.com/images/I/71QKQ9mwV7L.jpg"
+  },
+  {
+    "id": "b15",
+    "title": "Can't Hurt Me",
+    "author": "David Goggins",
+    "price": 23.99,
+    "image": "https://m.media-amazon.com/images/I/81gTRv2HXrL._UF1000,1000_QL80_.jpg"
+  },
+  {
+    "id": "b16",
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "price": 27.99,
+    "image": "https://m.media-amazon.com/images/I/71f6DceqZAL.jpg"
+  },
+  {
+    "id": "b17",
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "price": 20.00,
+    "image": "https://m.media-amazon.com/images/I/81Dky+tD+pL.jpg"
+  },
+  {
+    "id": "b18",
+    "title": "Zero to One",
+    "author": "Peter Thiel",
+    "price": 16.99,
+    "image": "https://m.media-amazon.com/images/I/71uAI28kJuL._UF1000,1000_QL80_DpWeblab_.jpg"
+  }
+]
